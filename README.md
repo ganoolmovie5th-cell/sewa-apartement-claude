@@ -2,7 +2,7 @@
 
 Platform marketplace sewa apartemen di JABODETABEK. 2.940+ listing real dengan harga market rate, fitur bilingual (ID/EN), 3D hero scene, dan panel admin.
 
-**Tech Stack:** Next.js 14 · TypeScript · Tailwind CSS · Framer Motion · Three.js · Vercel
+**Tech Stack:** Next.js 15 · TypeScript · Tailwind CSS · Framer Motion · Three.js · Vercel
 
 ## Features
 
