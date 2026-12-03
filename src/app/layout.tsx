@@ -73,14 +73,6 @@ export const metadata: Metadata = {
     title: "SewaApartement – Sewa Apartemen JABODETABEK #1",
     description:
       "Platform marketplace sewa apartemen terlengkap di JABODETABEK. Ribuan pilihan untuk mahasiswa, pekerja, dan keluarga.",
-    images: [
-      {
-        url: "/logo.svg",
-        width: 512,
-        height: 512,
-        alt: "SewaApartement – Marketplace Sewa Apartemen JABODETABEK",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
