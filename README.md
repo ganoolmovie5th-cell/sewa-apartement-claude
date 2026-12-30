@@ -55,3 +55,13 @@ src/
 ## License
 
 MIT
+
+## QA
+
+```bash
+./node_modules/.bin/tsc --noEmit
+npm run lint
+npm run build
+```
+
+GTM and GA load through `next/script` (`afterInteractive`).
