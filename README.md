@@ -59,9 +59,12 @@ MIT
 ## QA
 
 ```bash
+npm test
 ./node_modules/.bin/tsc --noEmit
 npm run lint
 npm run build
 ```
 
 GTM and GA load through `next/script` (`afterInteractive`).
+
+Tes (vitest): `formatPrice` dan `getWhatsAppUrl` (nomor lokal 0812... diubah ke 62812...).

@@ -8,7 +8,8 @@ export function cn(...inputs: ClassValue[]) {
 export function formatPrice(price: number): string {
   if (price >= 1000000) {
     const inMillion = price / 1000000;
-    return `Rp ${inMillion % 1 === 0 ? inMillion.toFixed(0) : inMillion.toFixed(1)} Jt`;
+    // 1 desimal, tanpa ".0" (1.950.000 -> "Rp 2 Jt", bukan "Rp 2.0 Jt").
+    return `Rp ${Number(inMillion.toFixed(1))} Jt`;
   }
   return `Rp ${price.toLocaleString("id-ID")}`;
 }
@@ -23,7 +24,9 @@ export function getWhatsAppUrl(
   message?: string,
   apartmentName?: string
 ): string {
-  const cleanPhone = phone.replace(/\D/g, "");
+  // wa.me butuh format internasional: 0812... -> 62812...
+  const digits = phone.replace(/\D/g, "");
+  const cleanPhone = digits.startsWith("0") ? "62" + digits.slice(1) : digits;
   let text: string;
   if (message) {
     text = message;
