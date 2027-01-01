@@ -290,7 +290,7 @@ export const SAMPLE_LISTINGS = [
     images: [
       "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=800&q=80",
       "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
-      "https://images.unsplash.com/photo-1505873242700-f289a29e1724?w=800&q=80",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80",
     ],
     amenities: ["wifi", "ac", "pool", "security", "furnished", "elevator", "laundry"],
     description: {
@@ -435,7 +435,7 @@ export const SAMPLE_LISTINGS = [
     bathrooms: 1,
     images: [
       "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800&q=80",
-      "https://images.unsplash.com/photo-1505873242700-f289a29e1724?w=800&q=80",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80",
     ],
     amenities: ["wifi", "ac", "security", "furnished", "elevator", "laundry"],
     description: {
@@ -544,7 +544,7 @@ export const SAMPLE_LISTINGS = [
     bedrooms: 0,
     bathrooms: 1,
     images: [
-      "https://images.unsplash.com/photo-1505873242700-f289a29e1724?w=800&q=80",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80",
       "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800&q=80",
     ],
     amenities: ["wifi", "ac", "security", "laundry", "elevator"],
@@ -696,7 +696,7 @@ export const SAMPLE_LISTINGS = [
     bathrooms: 1,
     images: [
       "https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=800&q=80",
-      "https://images.unsplash.com/photo-1505873242700-f289a29e1724?w=800&q=80",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80",
     ],
     amenities: ["wifi", "ac", "pool", "security", "furnished", "elevator", "gym"],
     description: {
@@ -990,7 +990,7 @@ export const SAMPLE_LISTINGS = [
     bathrooms: 1,
     images: [
       "https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80",
-      "https://images.unsplash.com/photo-1505873242700-f289a29e1724?w=800&q=80",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80",
     ],
     amenities: ["wifi", "ac", "security", "furnished", "elevator", "laundry", "pool"],
     description: {
